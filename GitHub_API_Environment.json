@@ -1,0 +1,27 @@
+{
+  "id": "github-api-env",
+  "name": "GitHub_API",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://api.github.com",
+      "enabled": true
+    },
+    {
+      "key": "token",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "owner",
+      "value": "YOUR_GITHUB_USERNAME",
+      "enabled": true
+    },
+    {
+      "key": "repo",
+      "value": "",
+      "enabled": true
+    }
+  ]
+}
+
